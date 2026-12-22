@@ -1,44 +1,37 @@
-# South Africa GBV Support & Safe Shelter Directory
+# South Africa GBV Support Directory
 
-> **Live Application**: [https://bongamanzini.github.io/gbv-support-directory/](https://bongamanzini.github.io/gbv-support-directory/)
+**Discipline:** Software Engineering
 
-A privacy-by-design crisis support and safe shelter directory connecting survivors of Gender-Based Violence (GBV) with accredited emergency resources across all nine South African provinces without leaving a digital trace.
+A static web directory of emergency hotlines, safe shelters, and Thuthuzela Care Centres across South Africa's nine provinces for Gender-Based Violence (GBV) survivors. It is built so people on shared or monitored phones and computers can look up crisis resources without leaving browsing history, cached session data, or tracking behind.
 
----
+Live demo: https://bongamanzini.github.io/gbv-support-directory/
 
-## The Informatics & Privacy-by-Design Angle
+## Features
 
-- **The Problem**: Domestic abuse survivors seeking help on phones or shared household computers risk severe physical retaliation if their browsing history or cached session is discovered by an abuser.
-- **The Informatics Solution**:
-  - ** Quick Exit Button & Hotkey (`ESC`)**: Instantly purges `localStorage`/`sessionStorage` and triggers `window.location.replace()` to redirect immediately to Google Weather, erasing the back-button navigation stack.
-  - **Disguised Tab Mode**: One-click toggles browser tab metadata, title, and favicon to *"South Africa Weather & News"* for discreet browsing in unsafe rooms.
-  - **Zero Tracking**: Zero analytics cookies, zero third-party telemetry, zero server-side IP logging.
+- **Quick Exit (`ESC` or button):** Clears `localStorage` and `sessionStorage` and redirects to Google Weather via `window.location.replace()`, removing the page from the browser's back-button stack.
+- **Disguised Tab Mode:** Toggles the browser tab title and favicon to "South Africa Weather & News" for discreet browsing.
+- **No tracking:** No analytics cookies, third-party telemetry, or server-side IP logging.
+- **Emergency hotlines:** Quick reference for the National GBV Command Centre (`0800 428 428` / USSD `*120*7867#`), SAPS Emergency (`10111`), TEARS Foundation (zero-airtime USSD `*134*7355#`), and Childline South Africa (`116`).
+- **Shelter and TCC locator:** Filterable list of provincial shelters and Thuthuzela Care Centres across Johannesburg, Soweto, Cape Town, Durban, East London, Polokwane, and surrounding areas.
+- **Safety planning checklist:** Practical steps for securing documents and planning emergency transport before leaving an unsafe environment.
 
----
+## Stack
 
-## ️ Directory Resources
+- HTML5 and Vanilla JavaScript (ESNext)
+- Tailwind CSS
+- Lucide Icons
+- GitHub Pages
 
-- **Emergency Toll-Free Lines**:
-  - National GBV Command Centre: `0800 428 428` / Zero-Data USSD `*120*7867#`
-  - SAPS Emergency: `10111`
-  - TEARS Foundation (Zero-airtime USSD): `*134*7355#`
-  - Childline South Africa: `116`
-- **Provincial Shelters & Thuthuzela Care Centres (TCCs)**: Filterable resource locator for Johannesburg, Soweto, Cape Town, Durban, East London, Polokwane, and beyond.
-- **Emergency Safety Planning Checklist**: Practical guidance on safeguarding documentation and emergency transport before leaving an unsafe environment.
+## Running locally
 
----
+This is a single-page static site with no build step or package dependencies.
 
-## Tech Stack
-
-- **Frontend**: HTML5, Vanilla JavaScript (ESNext)
-- **Styling**: Tailwind CSS
-- **Icons**: Lucide Icons
-- **Deployment**: GitHub Pages
-
----
-
-## ‍ Author
-
-**Bonga Manzini** 
-BSc Informatics – University of South Africa (UNISA) 
-Portfolio: [https://bongamanzini.github.io/portfolio/](https://bongamanzini.github.io/portfolio/)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/BongaManzini/gbv-support-directory.git
+   cd gbv-support-directory
+   ```
+2. Open `index.html` directly in a browser, or serve the folder locally:
+   ```bash
+   python3 -m http.server 8000
+   ```
